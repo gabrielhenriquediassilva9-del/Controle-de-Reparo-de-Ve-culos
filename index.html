@@ -4,8 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Controle de Reparo">
+<meta name="theme-color" content="#1f4ed8">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Controle%20de%20Reparo%22%2C%20%22short_name%22%3A%20%22Controle%20de%20Reparo%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%230f1117%22%2C%20%22theme_color%22%3A%20%22%231f4ed8%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAH50lEQVR42u2dzW8VVRiHz9w0NWHlwqTuXLmhGFqBlgD9sJoYNy5IAGPUCC740AiU/hkVNWLbRbGoxEQT3BoThAIFLIbyISQk/AN250pDY6yLxuZye%2B/MmTkf874zz5ObENp7pzPnPPM777nzlbzw5iMDUJQGTQAIBAgECAQ1pMskNAI4CIQ/4JZAZpVWAGogQCCgiAaKaACGMGAWBiQQUEQDkEDALAxIIEAggI1FNNN4IIGAIhpIIKhjDUQjAAkEpSUQB1OBBAJmYUARDQxhAAgEzMKAIhooogGogQCBAIEAgQDazMI4pRVIIEAgQCBAIIC8RTSNAA4CcTAVGMIAgUDrEEYNBCQQlDcLow2ABAKm8UARDQxhABTRQAIBAkFNimhmYUACAQIBszAggQByFtE0ArgIxLEwcBNIPQ/P9%2Btd%2Bd537uiugRJjVL9U27Nmv%2Br2p4gGx1mYZv8fKI%2BfNR6c79fbBSSQDIe%2B7VebQDQ6uAm0qvZVvRDS1wvJlndva2zu3795uZI79EvvLelaYZUCudhz5sa/ud7/0a6G4xJslqnXoXoV0e59X6XVqKlA1Ri8UhzStYE1SiBF%2B70ih5TdpfX%2B19uqJHRKMaSlX%2BqSQDLjJ2WttOwqmgSqUvxUxqFaJFCVZj0IRPxUKoR0HI13aUcV8ZPhkOSj8SrOGqj5OHv/3DaxXaPgnOh757ZT/YjtJs4H0hFCLntRrQWqW/yoc6hB%2BaPpSweK6Fyve3NUP0%2BH0Nx2rsqw5e7cdlNXUuyX1iyNSp6xWoH4Sd0ESae0bn3/lsj42cGkLIW%2Bg79RRFM7u%2B1gMnoq2XowdgLd/Yp0CZZMh2InU9IXS6A7eBOR/lgmNbCnkkRr8KTv0GLYLTk7QHeWGUUfhB1hGthT8SgK3AUN7MEhJ4ECze%2BwR5pD3GAKJBLki8Ql4kceS2cHuMEUCEwg30fXlmaJH6khNDvgvbtJIHCCZ2XUC%2B/d7bmIvj07SCdJ5vbsIEU0yCqiARxqIB62Uj989jhFNHW0YwJhEAa5DWFR%2BWf%2BxXzrN/q45t39ZHw870eeOX06Zg0kVJ3mT9VTowLqNH8wjkYNyfb4%2Bnit7PG4BKbxEF6gJFn1%2BAqXH7UKIV/h0XY5fnucBAKGMEAgUCtQ%2BGvavUzCazWT9zUDb78crz0u9FDGc291b/hZ79o/f/7xsMLqPPt8b6dfLb/9upc/4ftQRpSDqV2jj22mUe286djEVTIpxZt1er77OZdJnWPMZ48nOw5f99sWt2Z2FZiN26jTFu0a2ajjccMHjtzwHA2R26ttKVO4Edc%2Bq9ehvBsucEvLPxrvYo9qh%2Bw33OfW%2Be7uZMeR696b5tb0rmj2KB3LLDc8ZaNWJnpSPtg9udxxFDvqcxRLBgIItGgnkEd7dDlU2J50aexlGvTnUDJwZCFEGy1O745sjxaHbDbclzpZGnnIjobkXVDUksuyZ2Wix92etsvJ3MntEujoQqDGWpzaXVYfy8yhvPZ48SYzjQaPXRcqUCeH7AW6eOmn5v%2B%2BNvZGtQUKYc%2B6K20XuPZbF4eSwZACGWN%2BfdohS3ta1CmgkTSHItuzseJJWWb35PLOog4FF6hFIxuBUuyxd0iXQCXa08zwXz8KLaLtBc%2B0x/I9ightjz1XN%2B29umlvzgQ6di1aSz26cNijGZk5JCeEUuIngj2FFzv894XM93SZ6rLzwwVFa1tu9hSzx4g6IzHvwFSBgWw9fsLZU2zJlvYYE/eJhZER/uwhsV%2Bad08uc5tfTUiLn5yzMCKojA2XHD/GmJtf7rG/Q5mOp1gWQsHjO4OGhFtZzV1awZjuyWVLjYrZJqiItj/UZfl%2BsSOYx8mXryjaeMjs5pkhuyI6YkNu3jcTbc/bvG9GjkExN7xAFHXUS91dWu1DKG9cQYgvG43AabyNGdjjUom3RFH6%2BR7iBLIJ83Q/bOyRMGR0WqX4BVBKFKUfO7vxxVDmcoTe5nfNksInlNXw3sUrEz15h6fm93e2OaMlu5Lo3%2B/17p9%2B%2BMPRcIVO7/5pmX1sv%2BHRHMrMwkw9GmU1pboly1897/aILqJDNKVwewROr9zrsEZldkfsiW%2BPKf2EMl9lQW3tKaCO39lfV6dbq0Zjy4GpB98fc1xCPR8ZE8GeTD1EfJG45cBUKZ/FHvVDWIsHuaKoturIsccYk%2Bz%2BeF5gA6WYVAFvFj4fcenU0PasL3/P8StqEoh0UZc9/wvE88Kwp%2BP4ZDML45GX2NPRn2w3kj3HL9M38bn22WiuPu6eXG55Z7pPhdVZX%2BzQCavimHOidWTPRiFSFIl5oggCKRiYOgnR9ucu9hQYJRuCTj2v02vopJ9vT1p08ZU9Qyfnba8LozdLv1TD8TzldWkc7WleDS5tVsCwpxDyXvfkWrFk6MQl%2BrJErn76SvzKNyV%2Bhk/mm5VTA0kZybxfcFOwds65/gxhZQ9k45fLdaj5jzavDNN4HApujzHMwmS8RspwqPkPjYxfLrbmJJAUIjvUYk/h5STD47/QeXK48slYiJl5mj2nnKbhCCTaIe8atWSboz0IpMMhE%2BY%2Biu72GGOSEQSSyrwnjTaqM3rK27fHCKTMIUuZUspwj/YYY5KRUwgkXqPJMS/LGZ3wf9gKgapvUghvmgW6SMfolOnVVGki5QICgRNdXNUDTgJxXRi4wLEwQCAocwjjylSgiAaKaKAGAgQCQCCIx3%2BF2n/cGtFK%2BwAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/png%22%7D%2C%20%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAATJ0lEQVR42u3dzY9dZR0H8OdMTjCycmEy7lyxkNYX0LZa2mlFE%2BPGBYoaBV9wAUUSoPTPQOJLYUh8R0OiBreEpJaWl5ZiABWqJP4DdMdKYkOsi9FhoDN3zr33nOf188ldkAAz956X7/f5nTv33O7DX3o9ANCeFZsAQAEAoAAAUAAAKAAAFAAACgAABQCAAgBAAQCgAABQAAAk1YfORgAwAQDQzgRgAAAwAQCgAACoXR/CFVsBwAQAgAIAQAEAoAAAUAAAKAAAFAAAZXAzOAATAAAKAAAFAECd3A4awAQAgAIAQAEAoAAAqIgvhAEwAQCgAABQAADUyc3gAEwAACgAABQAAAoAgIq4GyiACQAABQCAAgBAAQCgAABQAAAoAADK0YfOF8IAmAAAUAAAKAAAFAAACgAABQBAedwOGsAEAIACAEABAKAAAKhIH7wLDGACAEABAKAAAFAAAFSjD8EXwgCYAABQAAAoAAAUAAC1cDtoABMAAAoAgOq5GRyACQAABQCAAgBAAQCgAABQAAAoAAAUAACZ84UwACYAAJqaANwJAsAEAEBLE4CbwQGYAABQAAAoAAAUAAAKAAAFAIACAEABAKAAAFAAACgAABQAAPH1XecLYQBMAAAoAAAUAAAKAAAFAIACAEABAKAAAFAAACgAABQAAAoAgNj60NkIACYAANqZAAwAACYAAFqaAELwhTAAJgAAFAAACgAABQCAAgBAAQCgAAAohHsBAZgAAFAAACgAAOrkbqAAJgAAFAAACgAABQBARXwhDIAJAAAFAIACAKBObgYHYAIAQAEAoAAAUAAAKAAASud20AAmAAAUAAAKAAAFAIACAEABAFCkPnS%2BEAbABACAAgBAAQCgAABQAAAoAADK426gACYAABQAAAoAAAUAgAIAoHR98GdAACYAABQAAAoAgBr1IfhCGAATAAAKAAAFAECFepuATRd/e4ON0JQ9t71iI7Ss2/PNl20FQgivSf8m7dUBDXMJCEABYPmPXY8CAHQA1XMzOMJrv3H%2BN08OmAAAiwAUAM58HAkoAAAUABZ9OB5QADjbcVSgAAAdgALASQ6UwhfCANusD/be7i5hJgDqPL1vtBFwkKAAABrV7b3tJVuhKa9a2THYR10IqrwAblcALaX/Y9KfOTvgWzqgWi4BASgALP/BYdMS3wlMeifP/SfVr77n4EopTzXOC9ypA1wIMgFgHVdV%2BitXFACgA0pdQKAAsPyn3aMIBQAoWhQAlv9Ms7UNAQoA6Y8OQAGA5b9VBQoAJyp6FwUAYqjyjW9tUYe%2B63whTJ3%2B9utPSn922gXLf0L41cdu/Ni33UrSBAAYwlAAWP7LHYcZCgCnJfUPAQ42BQCW//YICgDLfxrrAIecAgCLTcsOFADOQ3QzCgBETCM7yOJDAWD5L/11AAoAMKihALD8x3GIAsBZR%2BVDgKOxqALogkfxD5cUyK0DnJUlPEwA5S//f2XBheZmEX1nGyBEmGBd8vHvuFl0/peAKNlfLf/Jtb8dnAVMACH4Qhgs/9l%2BJy79vTHixQTAVMv/T0l/ct6V2R6iKADpDzpAAYDlPygALP/BEKAAwPIfHaAAsPxHB2h3BQACAgsXBYCzCB3v6C1YH9wLAst/5tnRS306TOCYAFhwAfVLn/yi7N2d7TGsAJD%2BoAMUAFj%2BYzVTO7eDLsNfnDDkV/zLvBkgeUwAWP7T6N63plEAOFXQASgALP%2BB6AVwxSPnh1UStQ8BTvNkDxNA5hd/9ln%2BU3sH7LMBU%2BltAhaz9JcFetWQ/hIQlv/gUFcAADqgGW4Gl%2Bv58AvnA42RRSYAwKIHBeBMAEc%2BCgAABWARBI5/RtF94rsv2gr5eMXRDyHccMefbQQFIK8BbaEAJD6gDxSA3Ac0gQIQ/YAaUACiH1ADCkD0A2pgQAHcccFWeCf6f77fRoDKa%2BB7Vr3/44Ng0h%2Bc6SYABwRgFDABSH/Aua8AHAGABFAA9j0gBxSAvQ5IAwVgfwMyocwC6EJo7SH9gW07oLUwbG4CeFn6A/KhwUtA0h%2BQEi0WgPQHZEW7EwAAWwqgjTc7LP%2BB%2BYaABoKxiQng5Z9Jf0BuXD0BANCk%2BgvA8h%2BQHiYAAN5VAFcqflj%2BA0sPAdUmpAkAoN0JoOLqPmAHA5KkxQIAYFYB1PoRB8t/YMQhwN1AAahoArAJABRAPV5y/QeQKrvpQ2fPAgxQXVq6BATQKAUAoAAAUABFe%2Bmn3gEGZIsJAAAFAIACAEABALSqD%2BGKrQAwTFWBaQIAaHUCcCcIgIEqC0wTAECrE4CbwQG0OQKYAAAapQAAFAAACgCA6vU2wUBvn7ku2U46%2Bk/bnxL9%2B/jxVL/6fQ89ZPsrgIJz/%2BrnoAmQ%2B/M%2BB00wg0tAuad/zs8H8kz/nJ%2BPCUD0L/vEjAKI/nmfmFHABFDJQtsogPQ3CiiAdrNVByBbdYACAEABNLasNgRgWW0IWEbfdb4QpuA8ffvMdd4QRp7O%2B5wXfkO4ssA0AQA0SgEAKIC2lXs93TsBpFLu9XTvBCgAAAUAgAIAQAEAoAAAUAAAKAAAFAAA5RVAF2p7LKTcO%2Bq4FxCplPsVK4s/87rS0gQA0Ki%2Bsw0ABg8ANTEBbCnDAq%2BluP5DWiVeBfLlwAqghjyV/shT6b9UhoRQ2xfC7L/r3IuPHqzm5Xzw69fs/C/3bP7Tm29cdDQT0wc%2BtGfIf3bpG1%2BoKVvqKwDeu6xOe4PlmYk/9GzUB6RK/PdYffypfPrA8l8B5NgBi4X%2BwHNVGRA59Af2QeQykP4KYI4OCFG%2Ba2X06N/pHFYDpI3%2BncogQg2IfgWQ1ygQIfd3Op81AWlzf6eZYKImkP4zdPvufL7KFzb6%2B8BjNUH86N%2BWGiB59G9rpxpInuP1vQNsAphvGqjjBNv6ZNQAuR2Zq48/5bBUAM6xSM/KyebINJI2q9t31/O1vrYX1w86wZx%2B5HxklnLg7T92rspjwAQg/Y0Cjky536iabwWRvLRLSf8Sny0l7us337i48ZAkJgAnWKZP2%2BrMkWnJ38oEUN/3wWx9HEhR3aUvpY0C0n/0VX/R263ihHQ3UOmpAxyZon%2BWC%2BsHL6wfrPKo6PbX%2B1dAW/ef3DS2S39HzvIO1PV%2BgPcApP%2BsV6QDHJmZRP/lE6vz/i/XPHhpotVkNTXQxAQQYQio%2BJqJDpD%2B8Y%2BTBeI%2BfiVUUAPd/ruea%2BRMuLB%2Bk/TXAdI/2yNkotCftAwOHCt7Ae0SEJAy%2BiPn/tW/d5km2FhWllsDDU0AEw0BjfzBjCHA8n/coyJV7k80ExTaAW39GejoO6mdP5f0h6H211jpf/nEaobpv9MTG/hUp7vCPPEEcOy51s6NC4/cVMo5Zg4gwyNzmegvZRtuTgNbn/OQEeHA3SWNAi0WwFgdoABosAAWOwYKiv7h3VBBBzRaAMt3QLOXRHSA9G82%2Boc3QSkd0G4BLNMBjV8Q1wHSv/HoH9IERXRA0wWwcAcoAFHbWgHMtdNLjP6rQ3zeV3H1T8i/A1ovgAU6IEn6nzr95E7/6vM3f1EHIP3HWrkv/yq2/tjMO6A70HwBhBBemKcDYhbAjNxP2wQKoJ0CqDL9d30jd5QXsvFbPp1xByiA%2BWogTvrPlfupmkAHSP/ion/4R71GfDnXPHgp2w7wfQDvyGQnLZn%2Bo/wEkP5juXxi9Zlrb3nm2lsy3CbuBbRNB7zwSJoP9Y0Y3Bs/KsnbA0j/cqN/UpsdsPavP2ayZVwC2tHVNTDp9Z%2BJlu2TdoCrQJkY/cgcuGcrW/hHflE51IBLQLOmgWgXhaa7aONyENI/TxvXhdJeGjIBDJ0Gplv%2BR8jo6eYAQ0Bly//G0z/t64o/E/Shu%2BIU2n0a%2BP5UNRlnhX7q9JPeD0D6Z25jGlh764lov9EloJRiXp9xLYhRSP/Ja%2BD9X954RJkAIMvZiAyX/3Wnf1avLs4cYAIY5PUn7qxgST7Fb5xiyxB/%2B0v/rES7CqQA0kh1QcaFIBZL/yIsk/7t3LtUAQDysfXlvwIAy38XfzJ6gTHTP4TQd86A6NJehxn9T0IdQtK/6PTPx5G3noh8NpkAdvcP73PaPrZ8vTJpuCNx1/4KACz/a1j%2BVyDVBKMAYsvh73D8LRAFLY2zTc8KKACw/G937Z/Dy9wosPMPH1IAAA0t/9M%2B/97fcDACR5Hlv%2BX/0ul//uFDn7kn6r1VTAAAjc4uCgAs/y3/c3H%2BZNR3AhQAYBHd6DPvQ/CFMCzPUWT5X2QEJ3m9s9P//MlDn7nnWRMAQG0r8aymFgUQWw5fzejrIS3/G1/%2BvyeRo4XywLHj/MnDCgCgxYW5CSAjH/nKozaC7VP9lnfbn6lHga0/PJOtvdKF4LHrY1xpr8CM/tsdHkUcmdV87VehNTDvzzx/8nCE48cEAFj%2BT3tFaNuflsM2VwAAE44COb%2B7sGKKTnANKN1VoEl%2Br8Mj%2ByPT9Z9U8b3M/37u5OGpjx8TwCDX3/poGVkc/TdOsWWIvP1d/4kzCmS45RUAUKqYAbpAB2R76V8BZCHmEODDX81y/SfJKDDK0HDuJ9N%2BIkwBNNEB0p8cFtHt1MDw9E%2B7/RXAUNNd7J46naf7%2Bd4AqPvIZLGIL%2BhDxQqg8jnA2h8TTMJRIPN5SwHkstSaIqknTX8LzyKOTG8ARB4FRl/%2BT/o2gALIaw4YK7JH/FFYPnsVA0eB2em/0/NM%2BPx9IUyONXDq9JPZLvy3cOTAhGv/COdab7fNOWuv//0PxyJ0wMY/zNUEMZf819%2B67mBo8MikMn1nG%2BQ9DezaBEku9ThsyMrlE6uZ/%2B3NMtd5pjvdTABz23Pr%2BsXoS62sLujvsfx3ZOqAWOk/7QRgLYf1P7R5xvkroIWWWl9d99rJf%2B/M/hvQyj4DXPTyf/Z/8/yP1xSAHPSqsY8qTP%2BEFAAg/VtMfwVgqeX12lPSv9H0VwDONK/U/pL%2Bjaa/AnCmeY32mvRvNP0VACD9G01/BWCpZSGJ9G80/RWAlJT%2BSP9xor/Ez1UoAFkp/ZH%2BbS38N7kX0MiJefH3x6p5LXYo0r/K3DcByE3pj/RfPPrruJFG33W%2B1mNke7/2yGu/u7vo5%2B/LXpD%2BWS38Jwpql4Cmy9BQXA1sPG2Q/lml/3RcApKn0h/p32L6KwCpKv2R/o2mf3AJKFq2Zns5SPQj/dtMfxNA6zkr/et26N6zpSRs4%2Bk/%2B/XO3o8mAKOA6Mfa39pfAagB0Y/0l/4KIP8aiNkEch/pL/0VQHMDgehH%2Bkt/BVDAQDBWGQh9pL/0VwBll8HwPpD4LBa7OYRd4%2Bmf8OUrgML6AOZy6N6zz/3oiLV/uWv/6f4GNITQh845Akj/XK/8TBnRPggGSP%2BGrvu/awIwAEDjKZwk%2B6T/wO0waUSbAKByh%2B87m9tTkv6Z7LveV38A0j9X0%2BazCQAk8qUqf1f%2B6Z98aygAqN/h%2B85Y%2B5e29o%2Bx13wOAEiT/ttGcJySaPNvfhQAsH06T5qJW2N99i/a/LfTNUEm6Z/DPOQSEDQh4VWgzaS7fGJ1ePjO9R/Xt/aPs78UADDhgnRr%2BifP63zSP5O3Q1wCAqaNuSVjd%2BN/Xz4xXfe/Wnfo3qdtBWjEsz88Wm5KLtMBWb2uXV9ItOt1bgYHVK68tX%2BsWPYeADTk8P1npltl55njuaX/7sv/3faRAgCs5Wtc%2B8e10oXg4eHRzmOt5CGg9PTfdduu3X8m5sFgAgAqjHVrf5eAgO2XmXUPAXmm/5DlvwIAqC39TQCAIWDaiM82/TNc/gdfCAPMyKyyVtPlpn8IIUkUmwCg2SFg97sAFPRmQNHpP2RfKACAktI/cwoADAFlDwGl378o1fI/hLDigzEeHi0/1o6X3QHFp//xpxPufRMAME6WSf%2ByJieXgIBBQ0CG2VrBdf/kW14BAOVdCMo8/Yde/DEBADpA%2BisAIHfV3CvU9gkhdGv3n7bPgA1nH/psBWvwzNP/SDZvupgAgLmzyRxQQforAEAHNJr%2BwSUgYFsDrwWF5i8HDS/CI/n9ua0JAFgqrVoeBYpOfwUA6IBG0z%2B4BATMNvxaUGjmctBchXck4w9ad2vH/%2BQQB2Z1wA9u1gELpv8DWa%2BwXQICxkyxui8H1ZT%2BJgBgkjmgvlFg3mLLP/0VADBhB9RRAwvMNEWkvwIAJu%2BAcmtgsctZpaS/AgAidUBZNbDwOxkFpb8CANRAi9GvAIA0HZBnDSzz90slpn8IoTuiAIBFnVmiAzJpguX/bvXoA6V%2BnFYBAOlrIH4TjPJ5hXKjXwEAeXXA1GUw7ofUSk9/BQDkWwNLVsJ0n0muIPoVAFBYDSRXTfT/vwAeUADABDXwYFU1cPREhTdOVgCAGmgu%2BhUAoAYajX4FAKiBRqN/swBOOS6BuE3wuVxzv60FsQIAWm%2BC1nJfAQCtN0Gzua8AgBbLQOgrAKD%2BVpD1uxfAUQUA0KQVmwBAAQCgAACoXR86GwHABACAAgBAAQCgAABQAAAoAAAUAACF6EO4YisAmAAAUAAAVK13JwgAEwAALU0AbgYHYAIAQAEAoAAAUAAAKAAAFAAACgAABQCAAgBAAQCgAABI6r99idpZOfBjOgAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22512x512%22%2C%20%22type%22%3A%20%22image/png%22%7D%5D%7D">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Checklist de Veículos</title>
+<title>Controle de Reparo — Checklist de Veículos</title>
 <script>/* Chart.js 4.4.1 (MIT) embutido para funcionar offline */
 /*!
  * Chart.js v4.4.1
@@ -626,6 +632,67 @@ input[type=date] { color-scheme: dark; }
   80% { opacity: 1; }
   100% { opacity: 0; }
 }
+
+/* ═══ PACOTE COMPLETO 28/12/2026: tema, textos lineares e novos componentes ═══ */
+html[data-theme="light"]{
+  --bg:#f4f6fb; --surface:#ffffff; --card:#eef2f8; --border:#d7deeb;
+  --text:#172033; --muted:#5f6b84;
+}
+html[data-theme="light"] input[type=date]{color-scheme:light}
+body,.app-header,.tab-bar,.status-bar,.insp-card,.repair-card,.hist-card,.chart-card,.form-group,.check-group,.stat-card,.modal-sheet{transition:background-color .2s,color .2s,border-color .2s}
+.insp-modelo,.repair-model,.hist-card strong,.check-row span,.detail-lbl,.repair-obs,.repair-conclusion,.meta-chip,.defect-tag,.atk-tag,.oil-box,.empty-state p{
+  overflow-wrap:break-word; word-break:normal; hyphens:none; line-height:1.4;
+}
+.placa-tag,.badge,.status-pill,.meta-chip{white-space:nowrap; max-width:100%}
+.defect-tag,.atk-tag{white-space:normal; max-width:100%}
+.insp-header{flex-wrap:wrap}
+.insp-modelo{flex:1 1 100%; order:3; min-width:0}
+.insp-date{margin-left:auto; white-space:nowrap}
+.insp-footer{flex-wrap:wrap}
+.action-btns{flex:1 1 100%; margin-left:0; margin-top:4px}
+.act-btn{width:40px;height:40px}
+.check-row{flex-wrap:wrap}
+.check-row span{flex:1 1 100%; min-width:0}
+.tri-btns{flex:1 1 100%}
+.tri-btn{flex:1; height:36px}
+.detail-row{flex-wrap:wrap; gap:6px 12px}
+.detail-row>*:last-child{text-align:right; margin-left:auto; min-width:0; overflow-wrap:break-word; word-break:normal}
+.repair-top,.hist-top{flex-wrap:wrap}
+.repair-model,.hist-card strong{flex:1 1 100%; order:3; min-width:0}
+.hist-top .status-pill{margin-left:0 !important}
+.backup-banner{flex-wrap:wrap}
+.toast{white-space:normal; max-width:calc(100vw - 32px); text-align:center}
+.search-box{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:0 14px;margin-bottom:12px;min-height:48px}
+.search-box input{flex:1;min-width:0;background:transparent;border:none;outline:none;color:var(--text);font-size:.92rem;font-family:var(--font);padding:13px 0}
+.search-box input::placeholder{color:var(--muted)}
+.alert-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:12px}
+.alert-card.has-bad{border-color:rgba(247,95,95,.65)}
+.alert-title{font-weight:800;font-size:.92rem;margin-bottom:8px}
+.alert-item{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:11px 12px;margin-top:8px;font-family:var(--font);font-size:.84rem;cursor:pointer}
+.alert-item.bad{border-color:rgba(247,95,95,.7);background:rgba(247,95,95,.12)}
+.alert-item.warn{border-color:rgba(247,201,79,.6);background:rgba(247,201,79,.10)}
+.alert-item .grow{flex:1 1 100%;min-width:0;overflow-wrap:break-word;word-break:normal}
+.alert-ok{color:var(--green);font-size:.86rem}
+.share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn-whats{background:rgba(61,214,140,.14);border:1px solid var(--green);color:var(--green)}
+.vehicle-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:10px}
+.vehicle-title{font-weight:800;overflow-wrap:break-word;word-break:normal;margin-top:8px}
+.vehicle-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.settings-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:6px 16px;margin:18px 0 4px}
+.setting-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.setting-row:last-child{border-bottom:none}
+.setting-row .grow{flex:1 1 180px;min-width:0}
+.setting-row .hint{font-size:.74rem;color:var(--muted);margin-top:2px;line-height:1.35}
+.switch{position:relative;width:52px;height:30px;flex:0 0 auto}
+.switch input{opacity:0;width:100%;height:100%;position:absolute;margin:0;cursor:pointer;z-index:2}
+.switch i{position:absolute;inset:0;background:var(--card);border:1px solid var(--border);border-radius:99px;transition:.2s}
+.switch i:after{content:'';position:absolute;width:24px;height:24px;left:2px;top:2px;background:var(--muted);border-radius:50%;transition:.2s}
+.switch input:checked+i{background:rgba(79,142,247,.25);border-color:var(--accent)}
+.switch input:checked+i:after{left:24px;background:var(--accent)}
+.photo-preview{width:100%;max-height:260px;object-fit:cover;border-radius:12px;border:1px solid var(--border);display:block;margin-top:10px}
+.photo-actions{display:flex;gap:8px;flex-wrap:wrap}
+.tab-item{font-size:.58rem;padding-left:2px;padding-right:2px}
+@media(max-width:380px){.form-row label,.modal-form-row label{width:112px}.header-actions{gap:5px}.icon-btn{width:31px;height:31px}}
 </style>
 </head>
 <body>
@@ -635,12 +702,13 @@ input[type=date] { color-scheme: dark; }
 
 <!-- HEADER -->
 <div class="app-header">
-  <div class="logo">🚗</div>
+  <div class="logo"><img src="data:image/png;base64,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" alt="" style="width:38px;height:38px;border-radius:10px;display:block"></div>
   <div>
     <h1>Checklist de Veículos</h1>
     <p>Gestão de frota</p>
   </div>
   <div class="header-actions">
+    <div class="icon-btn" id="themeBtn" onclick="toggleTheme()" title="Tema claro/escuro">🌙</div>
     <div class="icon-btn" onclick="openFilterSheet()" title="Filtros">⚙️</div>
     <div class="icon-btn" onclick="exportJSON()" title="Exportar">📤</div>
     <div class="icon-btn" onclick="document.getElementById('importInput').click()" title="Importar">📥</div>
@@ -655,18 +723,32 @@ input[type=date] { color-scheme: dark; }
     <!-- ════ REGISTROS ════ -->
     <div class="panel active" id="panel-registros">
       <div id="backupBanner"></div>
+      <div id="alertsBox"></div>
       <div id="statsGrid" class="stats-grid"></div>
+      <div class="search-box">🔎<input type="search" id="searchInsp" placeholder="Buscar por placa ou veículo" oninput="renderTable()"></div>
       <div class="section-label">Inspeções</div>
       <div id="inspList"></div>
       <div id="inspEmpty" class="empty-state" style="display:none">
         <div class="icon">📋</div>
         <p>Nenhuma inspeção registrada.<br>Use a aba "Nova" para começar.</p>
       </div>
+      <div class="section-label">Aparência e sons</div>
+      <div class="settings-card">
+        <div class="setting-row"><div class="grow"><strong>Tema escuro</strong><div class="hint">Desligado usa o tema claro. A escolha fica salva neste aparelho.</div></div><label class="switch"><input type="checkbox" id="setThemeDark" onchange="setTheme(this.checked?'dark':'light')"><i></i></label></div>
+        <div class="setting-row"><div class="grow"><strong>Sons ao selecionar</strong><div class="hint">Toque curto ao navegar e marcar itens.</div></div><label class="switch"><input type="checkbox" id="setSoundTap" onchange="setSound('tap',this.checked)"><i></i></label></div>
+        <div class="setting-row"><div class="grow"><strong>Sons de conquista</strong><div class="hint">Ao salvar inspeção e fechar reparo.</div></div><label class="switch"><input type="checkbox" id="setSoundWin" onchange="setSound('win',this.checked)"><i></i></label></div>
+      </div>
     </div>
 
     <!-- ════ NOVA INSPEÇÃO ════ -->
     <div class="panel" id="panel-nova">
       <div class="section-label">Dados do Veículo</div>
+      <div class="form-group">
+        <div class="form-row">
+          <label>Veículo salvo</label>
+          <select id="fVeiculoSalvo" onchange="onVehicleSelect()"><option value="">Preencher manualmente</option></select>
+        </div>
+      </div>
       <div class="form-group">
         <div class="form-row">
           <label>Tipo *</label>
@@ -721,6 +803,17 @@ input[type=date] { color-scheme: dark; }
       </div>
       <div class="oil-box" id="oilStatus">— Preencha o KM atual e o KM da última troca</div>
 
+      <div class="section-label">Foto do defeito (opcional)</div>
+      <div class="form-group"><div style="padding:14px 16px">
+        <div class="photo-actions">
+          <button type="button" class="btn-outline btn-blue" onclick="document.getElementById('fFoto').click()">📷 Tirar ou escolher foto</button>
+          <button type="button" class="btn-outline btn-red" id="fotoRemoveBtn" style="display:none" onclick="clearPendingFoto()">Remover foto</button>
+        </div>
+        <input type="file" id="fFoto" accept="image/*" capture="environment" style="display:none" onchange="onFotoSelect(event)">
+        <img id="fotoPreview" class="photo-preview" style="display:none" alt="Foto do defeito">
+        <p style="font-size:.74rem;color:var(--muted);margin-top:8px;line-height:1.4">A foto é reduzida antes de salvar e fica somente neste aparelho, junto da inspeção.</p>
+      </div></div>
+
       <div class="section-label">Observações</div>
       <div class="form-group">
         <div class="form-row">
@@ -732,9 +825,26 @@ input[type=date] { color-scheme: dark; }
       <div class="form-msg" id="formMsg">✅ Inspeção salva com sucesso!</div>
     </div>
 
+    <!-- ════ VEÍCULOS ════ -->
+    <div class="panel" id="panel-veiculos">
+      <div class="section-label" id="vehicleFormTitle">Cadastrar veículo</div>
+      <div class="form-group">
+        <div class="form-row"><label>Tipo *</label><select id="vTipo"><option value="carro">🚗 Carro</option><option value="moto">🏍️ Moto</option></select></div>
+        <div class="form-row"><label>Veículo *</label><input type="text" id="vModelo" placeholder="Ex: Fiat Strada 2022"></div>
+        <div class="form-row"><label>Placa *</label><input type="text" id="vPlaca" placeholder="ABC-1234" maxlength="8" style="text-transform:uppercase"></div>
+        <div class="form-row"><label>Responsável</label><input type="text" id="vResponsavel" placeholder="Nome"></div>
+      </div>
+      <button class="btn-submit" id="vehicleSaveBtn" onclick="saveVehicle()">💾 Salvar veículo</button>
+      <button class="btn-submit" id="vehicleCancelBtn" style="display:none;background:var(--card);border:1px solid var(--border);color:var(--text)" onclick="cancelVehicleEdit()">Cancelar edição</button>
+      <div class="section-label">Veículos cadastrados</div>
+      <div id="vehicleList"></div>
+      <div id="vehicleEmpty" class="empty-state" style="display:none"><div class="icon">🚙</div><p>Nenhum veículo cadastrado ainda.<br>Cadastre acima ou salve uma inspeção para registrar automaticamente.</p></div>
+    </div>
+
     <!-- ════ REPAROS ════ -->
     <div class="panel" id="panel-reparos">
       <div id="repairStats" class="stats-grid" style="grid-template-columns:1fr 1fr 1fr"></div>
+      <div class="search-box">🔎<input type="search" id="searchRepair" placeholder="Buscar por placa ou veículo" oninput="renderRepairs()"></div>
       <div class="section-label">Pedidos de Reparo</div>
       <div id="repairList"></div>
       <div id="repairEmpty" class="empty-state" style="display:none">
@@ -762,6 +872,7 @@ input[type=date] { color-scheme: dark; }
           <input type="date" id="histFilterDtFim" onchange="renderHistory()">
         </div>
       </div>
+      <div class="search-box">🔎<input type="search" id="searchHist" placeholder="Buscar por placa ou veículo" oninput="renderHistory()"></div>
       <div class="section-label">Reparos Concluídos</div>
       <div id="historyList"></div>
       <div id="historyEmpty" class="empty-state" style="display:none">
@@ -792,6 +903,16 @@ input[type=date] { color-scheme: dark; }
         <div class="chart-title">🛢️ Status de Óleo por Veículo</div>
         <div class="chart-wrap"><canvas id="chartOleo"></canvas></div>
       </div>
+      <div class="chart-card">
+        <div class="chart-title">💰 Custo total por veículo</div>
+        <div class="chart-wrap" id="chartCustoVeiculoWrap"><canvas id="chartCustoVeiculo"></canvas></div>
+        <p id="custoVeiculoVazio" style="display:none;font-size:.8rem;color:var(--muted);line-height:1.45">Ainda não há reparo concluído com custo informado.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">💰 Custo por mês (últimos 6 meses)</div>
+        <div class="chart-wrap" id="chartCustoMesWrap"><canvas id="chartCustoMes"></canvas></div>
+        <p id="custoMesVazio" style="display:none;font-size:.8rem;color:var(--muted);line-height:1.45">Ainda não há reparo concluído com custo informado.</p>
+      </div>
       <div id="chartsEmpty" class="empty-state" style="display:none">
         <div class="icon">📊</div>
         <p>Nenhum dado ainda.</p>
@@ -810,6 +931,10 @@ input[type=date] { color-scheme: dark; }
   <div class="tab-item" onclick="switchTab('nova')">
     <div class="tab-icon">➕</div>
     <span>Nova</span>
+  </div>
+  <div class="tab-item" onclick="switchTab('veiculos')">
+    <div class="tab-icon">🚙</div>
+    <span>Veículos</span>
   </div>
   <div class="tab-item" onclick="switchTab('reparos')">
     <div class="tab-icon">🔧</div>
@@ -964,6 +1089,10 @@ function getOilInterval() {
 let checkStates = {};
 let db = loadDB();
 let repairDB = loadRepairDB();
+let vehicleDB = loadVehicleDB();
+let settings = loadSettings();
+let editingVehicleId = null;
+let pendingFoto = null;
 let chartInstances = {};
 let currentRepairId = null;
 let currentTab = 'registros';
@@ -971,18 +1100,43 @@ let currentTab = 'registros';
 function loadDB() {
   try { return JSON.parse(localStorage.getItem('veh_checklist_v2') || '[]'); } catch { return []; }
 }
-function saveDB() { localStorage.setItem('veh_checklist_v2', JSON.stringify(db)); autoBackup(); }
+function saveDB() {
+  try { localStorage.setItem('veh_checklist_v2', JSON.stringify(db)); }
+  catch (e) { return false; }
+  autoBackup(); return true;
+}
 function loadRepairDB() {
   try { return JSON.parse(localStorage.getItem('veh_repairs_v1') || '[]'); } catch { return []; }
 }
-function saveRepairDB() { localStorage.setItem('veh_repairs_v1', JSON.stringify(repairDB)); autoBackup(); }
+function saveRepairDB() {
+  try { localStorage.setItem('veh_repairs_v1', JSON.stringify(repairDB)); }
+  catch (e) { showToast('⚠️ Armazenamento cheio: exporte um backup e apague fotos antigas'); return false; }
+  autoBackup(); return true;
+}
+function loadVehicleDB() {
+  try { const v = JSON.parse(localStorage.getItem('veh_vehicles_v1') || '[]'); return Array.isArray(v) ? v : []; } catch { return []; }
+}
+function saveVehicleDB() {
+  try { localStorage.setItem('veh_vehicles_v1', JSON.stringify(vehicleDB)); return true; }
+  catch (e) { showToast('⚠️ Armazenamento cheio ao salvar veículo'); return false; }
+}
+function loadSettings() {
+  const prefersDark = !window.matchMedia || window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const def = { theme: prefersDark ? 'dark' : 'light', soundTap: true, soundWin: true };
+  try { return Object.assign(def, JSON.parse(localStorage.getItem('veh_settings_v1') || '{}')); } catch { return def; }
+}
+function saveSettings() { try { localStorage.setItem('veh_settings_v1', JSON.stringify(settings)); } catch {} }
 
 // ═══ INIT ═══
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('fData').value = new Date().toISOString().slice(0,10);
+  applySettings();
   buildChecklistForm();
   renderAll();
   updateRepairBadge();
+  document.addEventListener('click', e => {
+    if (e.target.closest('button,.tab-item,.icon-btn,.act-btn,.filter-pill,.stat-card.clickable,.alert-item')) playTap();
+  });
 });
 
 // ═══ TOAST ═══
@@ -999,13 +1153,15 @@ function switchTab(name) {
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
   document.getElementById('panel-' + name).classList.add('active');
   document.querySelectorAll('.tab-item').forEach((t, i) => {
-    const tabs = ['registros','nova','reparos','historico','graficos'];
+    const tabs = ['registros','nova','veiculos','reparos','historico','graficos'];
     t.classList.toggle('active', tabs[i] === name);
   });
   document.getElementById('scrollContainer').scrollTop = 0;
   if (name === 'graficos') renderCharts();
   if (name === 'reparos') renderRepairs();
   if (name === 'historico') renderHistory();
+  if (name === 'veiculos') renderVehicles();
+  if (name === 'registros') renderAlerts();
 }
 
 // ═══ CHECKLIST FORM ═══
@@ -1103,7 +1259,7 @@ function loadBackups() {
 // Chamado automaticamente a cada salvamento (adição, edição ou exclusão)
 function autoBackup() {
   const list = loadBackups();
-  list.push({ at: new Date().toISOString(), inspections: db, repairs: repairDB });
+  list.push({ at: new Date().toISOString(), inspections: db, repairs: repairDB, vehicles: vehicleDB });
   while (list.length > BACKUP_MAX) list.shift();
   // Se o armazenamento estiver cheio, descarta os backups mais antigos
   while (list.length) {
@@ -1132,8 +1288,21 @@ function saveInspection() {
   const items = getChecklistItems();
   const checks = {};
   items.forEach((_, i) => { checks[i] = checkStates[i] || 'nd'; });
-  db.push({ id: Date.now(), tipo, modelo, placa, data, resp, kmAtual, kmUlt, kmProx: oil.kmProx, dataUlt: dataUlt || null, dataProx: oil.dataProx, oilStatus: oil.status, checks, obs, checklistItems: items });
-  saveDB();
+  const registro = { id: Date.now(), tipo, modelo, placa, data, resp, kmAtual, kmUlt, kmProx: oil.kmProx, dataUlt: dataUlt || null, dataProx: oil.dataProx, oilStatus: oil.status, checks, obs, checklistItems: items };
+  if (pendingFoto) registro.foto = pendingFoto;
+  db.push(registro);
+  if (!saveDB()) {
+    // Armazenamento cheio: mantém a inspeção, retirando só a foto
+    delete registro.foto;
+    if (!saveDB()) {
+      db = db.filter(r => r.id !== registro.id);
+      showToast('⚠️ Armazenamento cheio: exporte um backup antes de salvar');
+      return;
+    }
+    showToast('⚠️ Foto não coube no armazenamento; inspeção salva sem a foto');
+  }
+  registerVehicleIfNew({ tipo, modelo, placa, resp });
+  playWin();
 
   const msg = document.getElementById('formMsg');
   msg.style.display = 'block';
@@ -1147,6 +1316,8 @@ function saveInspection() {
   document.getElementById('fDataProxTroca').value = '';
   document.getElementById('oilStatus').textContent = '— Preencha o KM atual e KM da última troca';
   document.getElementById('oilStatus').style.color = 'var(--muted)';
+  clearPendingFoto();
+  document.getElementById('fVeiculoSalvo').value = '';
   buildChecklistForm();
   renderAll();
   updateRepairBadge();
@@ -1160,7 +1331,9 @@ function getFilteredData() {
   const dtIni = document.getElementById('filterDtIni').value;
   const dtFim = document.getElementById('filterDtFim').value;
   const oleo = document.getElementById('filterOleo').value;
+  const busca = normBusca(document.getElementById('searchInsp')?.value || '');
   return db.filter(r => {
+    if (busca && !normBusca(`${r.placa} ${r.modelo} ${r.resp || ''}`).includes(busca)) return false;
     if (placa && r.placa !== placa) return false;
     if (dtIni && r.data < dtIni) return false;
     if (dtFim && r.data > dtFim) return false;
@@ -1171,6 +1344,7 @@ function getFilteredData() {
 
 function clearFilters() {
   ['filterPlaca','filterOleo'].forEach(id => document.getElementById(id).value = '');
+  const s = document.getElementById('searchInsp'); if (s) s.value = '';
   ['filterDtIni','filterDtFim'].forEach(id => document.getElementById(id).value = '');
   renderTable();
 }
@@ -1185,6 +1359,9 @@ function oilBadge(s) {
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]); }
 function fmtKm(v) { return v ? v.toLocaleString('pt-BR') + ' km' : '—'; }
 function fmtDate(d) { if (!d) return '—'; const [y,m,day] = d.split('-'); return `${day}/${m}/${y}`; }
+function fmtBRL(v) { return 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+function normBusca(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+function normPlaca(s) { return String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); }
 
 // ═══ RENDER TABLE (cards on mobile) ═══
 function renderTable() {
@@ -1227,6 +1404,10 @@ function renderTable() {
           <div class="act-btn repair" onclick="openRepairRequest(${r.id})">🔧</div>
           <div class="act-btn del" onclick="deleteRecord(${r.id})">🗑️</div>
         </div>
+        <div class="share-row" style="flex:1 1 100%">
+          <button class="btn-outline btn-whats" onclick="shareInspectionWhats(${r.id})">💬 WhatsApp</button>
+          <button class="btn-outline btn-blue" onclick="copyInspectionText(${r.id})">📋 Copiar resumo</button>
+        </div>
       </div>
     </div>`;
   }).join('');
@@ -1247,7 +1428,7 @@ function renderSummary() {
   `;
 }
 
-function renderAll() { renderSummary(); renderTable(); renderBackupBanner(); }
+function renderAll() { renderSummary(); renderAlerts(); renderTable(); renderBackupBanner(); renderVehicles(); fillVehicleSelect(); }
 
 function openBackupSheet() {
   const all = loadBackups();
@@ -1274,6 +1455,7 @@ function restoreBackup(idx) {
   if (!confirm(`Restaurar os dados de ${label}? Os dados atuais serão substituídos (um novo backup do estado atual é guardado antes).`)) return;
   db = b.inspections;
   repairDB = b.repairs;
+  if (Array.isArray(b.vehicles)) { vehicleDB = b.vehicles; saveVehicleDB(); }
   saveDB(); saveRepairDB();
   closeBackupSheet();
   renderAll(); updateRepairBadge(); renderRepairs(); renderHistory();
@@ -1332,6 +1514,11 @@ function openDetail(id) {
     <div class="section-label">Itens de Verificação</div>
     ${checkRows}
     ${r.obs ? `<div class="section-label">Observações</div><p style="font-size:.84rem;color:var(--muted);line-height:1.5">${esc(r.obs)}</p>` : ''}
+    ${r.foto ? `<div class="section-label">Foto do defeito</div><img src="${r.foto}" class="photo-preview" alt="Foto do defeito"><div class="share-row"><button class="btn-outline btn-red" onclick="removeInspectionFoto(${r.id})">Remover foto</button></div>` : ''}
+    <div class="share-row">
+      <button class="btn-outline btn-whats" onclick="shareInspectionWhats(${r.id})">💬 Enviar no WhatsApp</button>
+      <button class="btn-outline btn-blue" onclick="copyInspectionText(${r.id})">📋 Copiar resumo</button>
+    </div>
     <div style="height:16px"></div>
   `;
   document.getElementById('modalOverlay').classList.add('open');
@@ -1398,6 +1585,8 @@ function renderRepairs() {
   });
   if (filterPlaca) rows = rows.filter(r => r.placa === filterPlaca);
   if (filterStatus) rows = rows.filter(r => r.status === filterStatus);
+  const buscaRep = normBusca(document.getElementById('searchRepair')?.value || '');
+  if (buscaRep) rows = rows.filter(r => normBusca(`${r.placa} ${r.modelo} ${r.resp || ''}`).includes(buscaRep));
 
   const list = document.getElementById('repairList');
   const empty = document.getElementById('repairEmpty');
@@ -1416,10 +1605,12 @@ function renderRepairs() {
         ${r.conclusion.pecas ? `<div><strong>Serviços:</strong> ${esc(r.conclusion.pecas)}</div>` : ''}
         ${r.conclusion.obs ? `<div style="color:var(--muted);font-style:italic;margin-top:4px">${esc(r.conclusion.obs)}</div>` : ''}
       </div>` : '';
-    const actions = r.status === 'aberto'
-      ? `<button class="btn-outline btn-green" onclick="openCloseRepairModal(${r.id})">✅ Fechar Reparo</button>
-         <button class="btn-outline btn-red" onclick="deleteRepair(${r.id})">🗑️ Excluir</button>`
-      : `<button class="btn-outline btn-red" onclick="deleteRepair(${r.id})">🗑️ Excluir</button>`;
+    const actions = (r.status === 'aberto'
+      ? `<button class="btn-outline btn-green" onclick="openCloseRepairModal(${r.id})">✅ Fechar Reparo</button>`
+      : '')
+      + `<button class="btn-outline btn-whats" onclick="shareRepairWhats(${r.id})">💬 WhatsApp</button>
+         <button class="btn-outline btn-blue" onclick="copyRepairText(${r.id})">📋 Copiar</button>
+         <button class="btn-outline btn-red" onclick="deleteRepair(${r.id})">🗑️ Excluir</button>`;
 
     return `<div class="repair-card ${r.status}">
       <div class="repair-inner">
@@ -1440,7 +1631,7 @@ function renderRepairs() {
 function deleteRepair(id) {
   if (!confirm('Excluir este pedido?')) return;
   repairDB = repairDB.filter(r => r.id !== id);
-  saveRepairDB(); updateRepairBadge(); renderRepairs();
+  saveRepairDB(); updateRepairBadge(); renderRepairs(); renderAlerts();
 }
 
 // ═══ CLOSE REPAIR MODAL ═══
@@ -1480,6 +1671,7 @@ function concludeRepair() {
     obs: document.getElementById('repairObsConc').value.trim() || null
   };
   saveRepairDB();
+  playWin();
 
   const msg = document.getElementById('repairMsg');
   msg.style.display = 'block';
@@ -1488,6 +1680,7 @@ function concludeRepair() {
     updateRepairBadge();
     renderRepairs();
     renderHistory();
+    renderAlerts();
     showSavedNotice();
   }, 1000);
 }
@@ -1504,7 +1697,9 @@ function renderHistory() {
   sel.innerHTML = '<option value="">Todas</option>' +
     placas.map(p => `<option value="${esc(p)}" ${p===cur?'selected':''}>${esc(p)}</option>`).join('');
 
+  const buscaHist = normBusca(document.getElementById('searchHist')?.value || '');
   let rows = repairDB.filter(r => r.status === 'concluido');
+  if (buscaHist) rows = rows.filter(r => normBusca(`${r.placa} ${r.modelo} ${r.resp || ''}`).includes(buscaHist));
   if (filterPlaca) rows = rows.filter(r => r.placa === filterPlaca);
   if (filterDtIni) rows = rows.filter(r => r.conclusion?.dataConc >= filterDtIni);
   if (filterDtFim) rows = rows.filter(r => r.conclusion?.dataConc <= filterDtFim);
@@ -1534,6 +1729,10 @@ function renderHistory() {
       ${c.pecas ? `<div style="font-size:.78rem;margin-top:8px"><strong>Serviços:</strong> ${esc(c.pecas)}</div>` : ''}
       ${r.obs ? `<div style="font-size:.75rem;color:var(--muted);margin-top:4px;font-style:italic">Obs: ${esc(r.obs)}</div>` : ''}
       ${c.obs ? `<div style="font-size:.75rem;color:var(--muted);margin-top:2px;font-style:italic">Obs reparo: ${esc(c.obs)}</div>` : ''}
+      <div class="share-row">
+        <button class="btn-outline btn-whats" onclick="shareRepairWhats(${r.id})">💬 WhatsApp</button>
+        <button class="btn-outline btn-blue" onclick="copyRepairText(${r.id})">📋 Copiar</button>
+      </div>
     </div>`;
   }).join('');
 }
@@ -1544,7 +1743,7 @@ function closeFilterSheet() { document.getElementById('filterOverlay').classList
 
 // ═══ EXPORT / IMPORT ═══
 function exportJSON() {
-  const payload = { exportedAt: new Date().toISOString(), version: 1, inspections: db, repairs: repairDB };
+  const payload = { exportedAt: new Date().toISOString(), version: 2, inspections: db, repairs: repairDB, vehicles: vehicleDB };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -1564,7 +1763,7 @@ function importJSON(event) {
       if (!payload.inspections || !Array.isArray(payload.inspections)) {
         showToast('❌ Arquivo inválido'); return;
       }
-      if (!confirm(`Importar ${payload.inspections.length} inspeção(ões) e ${Array.isArray(payload.repairs)?payload.repairs.length:0} reparo(s)?`)) {
+      if (!confirm(`Importar ${payload.inspections.length} inspeção(ões), ${Array.isArray(payload.repairs)?payload.repairs.length:0} reparo(s) e ${Array.isArray(payload.vehicles)?payload.vehicles.length:0} veículo(s)?`)) {
         event.target.value = ''; return;
       }
       const existingInspIds = new Set(db.map(r => r.id));
@@ -1573,6 +1772,11 @@ function importJSON(event) {
       const newRep = Array.isArray(payload.repairs) ? payload.repairs.filter(r => !existingRepIds.has(r.id)) : [];
       db = [...db, ...newInsp];
       repairDB = [...repairDB, ...newRep];
+      if (Array.isArray(payload.vehicles)) {
+        const placas = new Set(vehicleDB.map(v => normPlaca(v.placa)));
+        payload.vehicles.forEach(v => { if (v && v.placa && !placas.has(normPlaca(v.placa))) { vehicleDB.push(v); placas.add(normPlaca(v.placa)); } });
+        saveVehicleDB();
+      }
       saveDB(); saveRepairDB();
       renderAll(); updateRepairBadge();
       showSavedNotice();
@@ -1610,7 +1814,8 @@ function renderCharts() {
 
   const cards = document.querySelectorAll('.chart-card');
   const empty = document.getElementById('chartsEmpty');
-  if (!dbF.length) {
+  const hasCusto = repairDB.some(r => r.status === 'concluido' && parseFloat(r.conclusion?.custo) > 0);
+  if (!dbF.length && !hasCusto) {
     Object.keys(chartInstances).forEach(destroyChart);
     cards.forEach(el => el.style.display = 'none');
     empty.querySelector('p').textContent = db.length ? 'Nenhum dado neste mês.' : 'Nenhum dado ainda.';
@@ -1621,7 +1826,8 @@ function renderCharts() {
   cards.forEach(el => el.style.display = 'block');
 
   const COLORS = ['#4f8ef7','#f7a14f','#3dd68c','#f75f5f','#a78bfa','#f7c94f','#38bdf8','#fb923c'];
-  const AXIS = { ticks: { color: '#7b82a8', font: { size: 11 } }, grid: { color: '#2e3350' } };
+  const cs = getComputedStyle(document.documentElement);
+  const AXIS = { ticks: { color: cs.getPropertyValue('--muted').trim() || '#7b82a8', font: { size: 11 } }, grid: { color: cs.getPropertyValue('--border').trim() || '#2e3350' } };
 
   // KM total: último KM de cada veículo dentro do período filtrado
   const placaMap = {};
@@ -1680,7 +1886,7 @@ function renderCharts() {
     data: { labels: months.map(m => m.label), datasets: datasets2 },
     options: {
       responsive: true, maintainAspectRatio: false,
-      plugins: { legend: { labels: { color: '#7b82a8', boxWidth: 10, font: { size: 11 } } } },
+      plugins: { legend: { labels: { color: AXIS.ticks.color, boxWidth: 10, font: { size: 11 } } } },
       scales: { x: AXIS, y: AXIS }
     }
   });
@@ -1699,7 +1905,7 @@ function renderCharts() {
     },
     options: {
       responsive: true, maintainAspectRatio: false,
-      plugins: { legend: { position: 'bottom', labels: { color: '#7b82a8', padding: 10, boxWidth: 10, font: { size: 11 } } } }
+      plugins: { legend: { position: 'bottom', labels: { color: AXIS.ticks.color, padding: 10, boxWidth: 10, font: { size: 11 } } } }
     }
   });
 
@@ -1720,13 +1926,325 @@ function renderCharts() {
     },
     options: {
       responsive: true, maintainAspectRatio: false,
-      plugins: { legend: { labels: { color: '#7b82a8', boxWidth: 10, font: { size: 11 } } } },
+      plugins: { legend: { labels: { color: AXIS.ticks.color, boxWidth: 10, font: { size: 11 } } } },
       scales: {
         x: { ...AXIS, stacked: true },
         y: { ...AXIS, stacked: true, ticks: { ...AXIS.ticks, stepSize: 1 } }
       }
     }
   });
+
+  // Custos de reparos concluídos
+  const concluidosCusto = repairDB.filter(r => r.status === 'concluido' && parseFloat(r.conclusion?.custo) > 0);
+  const custoPorPlaca = {};
+  concluidosCusto.forEach(r => { custoPorPlaca[r.placa] = (custoPorPlaca[r.placa] || 0) + parseFloat(r.conclusion.custo); });
+  const placasCusto = Object.keys(custoPorPlaca).sort((a,b) => custoPorPlaca[b] - custoPorPlaca[a]);
+  document.getElementById('custoVeiculoVazio').style.display = placasCusto.length ? 'none' : 'block';
+  document.getElementById('chartCustoVeiculoWrap').style.display = placasCusto.length ? 'block' : 'none';
+  destroyChart('custoVeiculo');
+  if (placasCusto.length) {
+    chartInstances['custoVeiculo'] = new Chart(document.getElementById('chartCustoVeiculo'), {
+      type: 'bar',
+      data: { labels: placasCusto, datasets: [{ label: 'Custo', data: placasCusto.map(p => custoPorPlaca[p]), backgroundColor: COLORS, borderRadius: 6 }] },
+      options: { responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => fmtBRL(c.parsed.y) } } },
+        scales: { x: AXIS, y: { ...AXIS, ticks: { ...AXIS.ticks, callback: v => fmtBRL(v) } } } }
+    });
+  }
+  const anchorC = todayMonthKey();
+  const [cy, cm] = anchorC.split('-').map(Number);
+  const mesesCusto = [];
+  for (let i = 5; i >= 0; i--) {
+    const d = new Date(cy, cm - 1 - i, 1);
+    mesesCusto.push({ key: `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`, label: d.toLocaleString('pt-BR', { month: 'short' }) });
+  }
+  const custoMes = mesesCusto.map(m => concluidosCusto
+    .filter(r => (r.conclusion?.dataConc || '').slice(0,7) === m.key)
+    .reduce((s,r) => s + parseFloat(r.conclusion.custo), 0));
+  const temCustoMes = custoMes.some(v => v > 0);
+  document.getElementById('custoMesVazio').style.display = temCustoMes ? 'none' : 'block';
+  document.getElementById('chartCustoMesWrap').style.display = temCustoMes ? 'block' : 'none';
+  destroyChart('custoMes');
+  if (temCustoMes) {
+    chartInstances['custoMes'] = new Chart(document.getElementById('chartCustoMes'), {
+      type: 'bar',
+      data: { labels: mesesCusto.map(m => m.label), datasets: [{ label: 'Custo', data: custoMes, backgroundColor: '#f7a14f', borderRadius: 6 }] },
+      options: { responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => fmtBRL(c.parsed.y) } } },
+        scales: { x: AXIS, y: { ...AXIS, ticks: { ...AXIS.ticks, callback: v => fmtBRL(v) } } } }
+    });
+  }
+}
+
+// ═══ TEMA E SONS ═══
+let audioCtx = null;
+function ensureAudio() {
+  if (!audioCtx) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    audioCtx = new AC();
+  }
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+  return audioCtx;
+}
+function tone(freq, start, dur, vol) {
+  const ctx = ensureAudio(); if (!ctx) return;
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = 'sine'; o.frequency.value = freq;
+  const t = ctx.currentTime + start;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g); g.connect(ctx.destination);
+  o.start(t); o.stop(t + dur + 0.05);
+}
+function playTap() { if (settings.soundTap) { try { tone(660, 0, 0.09, 0.05); } catch {} } }
+function playWin() { if (settings.soundWin) { try { tone(523, 0, 0.16, 0.07); tone(659, 0.1, 0.16, 0.07); tone(784, 0.2, 0.28, 0.08); } catch {} } }
+function applySettings() {
+  document.documentElement.setAttribute('data-theme', settings.theme === 'light' ? 'light' : 'dark');
+  const tb = document.getElementById('themeBtn');
+  if (tb) tb.textContent = settings.theme === 'light' ? '☀️' : '🌙';
+  const st = document.getElementById('setThemeDark'); if (st) st.checked = settings.theme !== 'light';
+  const sp = document.getElementById('setSoundTap'); if (sp) sp.checked = !!settings.soundTap;
+  const sw = document.getElementById('setSoundWin'); if (sw) sw.checked = !!settings.soundWin;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', settings.theme === 'light' ? '#f4f6fb' : '#1f4ed8');
+}
+function setTheme(theme) { settings.theme = theme; saveSettings(); applySettings(); if (currentTab === 'graficos') renderCharts(); }
+function toggleTheme() { setTheme(settings.theme === 'light' ? 'dark' : 'light'); }
+function setSound(kind, on) {
+  if (kind === 'tap') settings.soundTap = !!on; else settings.soundWin = !!on;
+  saveSettings();
+  if (on) { if (kind === 'tap') playTap(); else playWin(); }
+}
+
+// ═══ VEÍCULOS CADASTRADOS ═══
+function registerVehicleIfNew(v) {
+  if (!v || !v.placa) return false;
+  if (vehicleDB.some(x => normPlaca(x.placa) === normPlaca(v.placa))) return false;
+  vehicleDB.push({ id: Date.now() + Math.floor(Math.random() * 1000), tipo: v.tipo || 'carro', modelo: v.modelo || '', placa: v.placa, resp: v.resp || '' });
+  saveVehicleDB();
+  return true;
+}
+function fillVehicleSelect() {
+  const sel = document.getElementById('fVeiculoSalvo');
+  if (!sel) return;
+  const cur = sel.value;
+  const ordenados = [...vehicleDB].sort((a,b) => String(a.placa).localeCompare(String(b.placa)));
+  sel.innerHTML = '<option value="">Preencher manualmente</option>' + ordenados.map(v =>
+    `<option value="${v.id}">${v.tipo === 'moto' ? '🏍️' : '🚗'} ${esc(v.placa)} — ${esc(v.modelo)}</option>`).join('');
+  sel.value = cur;
+}
+function onVehicleSelect() {
+  const id = document.getElementById('fVeiculoSalvo').value;
+  const v = vehicleDB.find(x => String(x.id) === String(id));
+  if (!v) return;
+  document.getElementById('fTipo').value = v.tipo || 'carro';
+  onTipoChange();
+  document.getElementById('fModelo').value = v.modelo || '';
+  document.getElementById('fPlaca').value = v.placa || '';
+  document.getElementById('fResponsavel').value = v.resp || '';
+  showToast('🚙 Veículo preenchido');
+}
+function renderVehicles() {
+  const list = document.getElementById('vehicleList');
+  const empty = document.getElementById('vehicleEmpty');
+  if (!list || !empty) return;
+  fillVehicleSelect();
+  if (!vehicleDB.length) { list.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+  list.innerHTML = [...vehicleDB].sort((a,b) => String(a.placa).localeCompare(String(b.placa))).map(v => `
+    <div class="vehicle-card">
+      <span class="placa-tag">${esc(v.placa)}</span>
+      <div class="vehicle-title">${v.tipo === 'moto' ? '🏍️' : '🚗'} ${esc(v.modelo)}</div>
+      ${v.resp ? `<div style="color:var(--muted);font-size:.82rem;margin-top:4px">👤 ${esc(v.resp)}</div>` : ''}
+      <div class="vehicle-actions">
+        <button class="btn-outline btn-blue" onclick="useVehicleInInspection(${v.id})">Nova inspeção</button>
+        <button class="btn-outline btn-blue" onclick="editVehicle(${v.id})">✏️ Editar</button>
+        <button class="btn-outline btn-red" onclick="deleteVehicle(${v.id})">🗑️ Excluir</button>
+      </div>
+    </div>`).join('');
+}
+function saveVehicle() {
+  const tipo = document.getElementById('vTipo').value;
+  const modelo = document.getElementById('vModelo').value.trim();
+  const placa = document.getElementById('vPlaca').value.trim().toUpperCase();
+  const resp = document.getElementById('vResponsavel').value.trim();
+  if (!modelo || !placa) { showToast('⚠️ Preencha veículo e placa'); return; }
+  const dup = vehicleDB.find(v => normPlaca(v.placa) === normPlaca(placa) && v.id !== editingVehicleId);
+  if (dup) { showToast('⚠️ Já existe veículo com essa placa'); return; }
+  if (editingVehicleId) {
+    const v = vehicleDB.find(x => x.id === editingVehicleId);
+    if (v) Object.assign(v, { tipo, modelo, placa, resp });
+  } else {
+    vehicleDB.push({ id: Date.now(), tipo, modelo, placa, resp });
+  }
+  saveVehicleDB();
+  cancelVehicleEdit();
+  renderVehicles();
+  playWin();
+  showSavedNotice();
+}
+function editVehicle(id) {
+  const v = vehicleDB.find(x => x.id === id);
+  if (!v) return;
+  editingVehicleId = id;
+  document.getElementById('vTipo').value = v.tipo || 'carro';
+  document.getElementById('vModelo').value = v.modelo || '';
+  document.getElementById('vPlaca').value = v.placa || '';
+  document.getElementById('vResponsavel').value = v.resp || '';
+  document.getElementById('vehicleFormTitle').textContent = 'Editar veículo';
+  document.getElementById('vehicleSaveBtn').textContent = '💾 Salvar alterações';
+  document.getElementById('vehicleCancelBtn').style.display = 'block';
+  document.getElementById('scrollContainer').scrollTop = 0;
+}
+function cancelVehicleEdit() {
+  editingVehicleId = null;
+  ['vModelo','vPlaca','vResponsavel'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('vTipo').value = 'carro';
+  document.getElementById('vehicleFormTitle').textContent = 'Cadastrar veículo';
+  document.getElementById('vehicleSaveBtn').textContent = '💾 Salvar veículo';
+  document.getElementById('vehicleCancelBtn').style.display = 'none';
+}
+function deleteVehicle(id) {
+  if (!confirm('Excluir este veículo cadastrado? As inspeções dele continuam guardadas.')) return;
+  vehicleDB = vehicleDB.filter(v => v.id !== id);
+  saveVehicleDB();
+  if (editingVehicleId === id) cancelVehicleEdit();
+  renderVehicles();
+}
+function useVehicleInInspection(id) {
+  switchTab('nova');
+  document.getElementById('fVeiculoSalvo').value = String(id);
+  onVehicleSelect();
+}
+
+// ═══ ALERTAS ═══
+function renderAlerts() {
+  const box = document.getElementById('alertsBox');
+  if (!box) return;
+  const hoje = new Date().toISOString().slice(0,10);
+  const latest = {};
+  db.forEach(r => { if (!latest[r.placa] || r.data > latest[r.placa].data) latest[r.placa] = r; });
+  const oleos = Object.values(latest).map(r => {
+    const info = oilInfo(r.tipo, r.kmAtual || 0, r.kmUlt || 0, hoje, r.dataUlt || '');
+    return { r, status: info.status, kmProx: info.kmProx, dataProx: info.dataProx };
+  }).filter(x => x.status === 'bad' || x.status === 'warn')
+    .sort((a,b) => (a.status === b.status ? 0 : a.status === 'bad' ? -1 : 1));
+  const abertos = repairDB.filter(r => r.status === 'aberto');
+  if (!oleos.length && !abertos.length) {
+    box.innerHTML = `<div class="alert-card"><div class="alert-title">✅ Alertas</div><div class="alert-ok">Tudo em dia: nenhum óleo vencido ou em breve e nenhum reparo pendente.</div></div>`;
+    return;
+  }
+  const temVencido = oleos.some(x => x.status === 'bad');
+  box.innerHTML = `<div class="alert-card${temVencido ? ' has-bad' : ''}">
+    <div class="alert-title">⚠️ Alertas</div>
+    ${oleos.map(x => `<button class="alert-item ${x.status}" onclick="switchTab('registros')">
+      <span class="placa-tag">${esc(x.r.placa)}</span>
+      <span class="badge ${x.status === 'bad' ? 'badge-oil-bad' : 'badge-oil-warn'}">${x.status === 'bad' ? '🔴 Óleo vencido' : '🟡 Óleo em breve'}</span>
+      <span class="grow">${x.r.tipo === 'moto' ? '🏍️' : '🚗'} ${esc(x.r.modelo)}${x.kmProx ? ` · próxima troca em ${fmtKm(x.kmProx)}` : ''}${x.dataProx ? ` · vence em ${fmtDate(x.dataProx)}` : ''}</span>
+    </button>`).join('')}
+    ${abertos.length ? `<button class="alert-item bad" onclick="switchTab('reparos')">
+      <span class="badge badge-def">🔧 ${abertos.length} reparo(s) pendente(s)</span>
+      <span class="grow">${abertos.map(r => esc(r.placa)).join(' · ')} — toque para abrir os pedidos</span>
+    </button>` : ''}
+  </div>`;
+}
+
+// ═══ COMPARTILHAR (WhatsApp / copiar) ═══
+function inspectionText(r) {
+  const items = r.checklistItems || (r.tipo === 'moto' ? CHECKLIST_ITEMS_MOTO : CHECKLIST_ITEMS_CARRO);
+  const defs = items.filter((_, i) => r.checks[i] === 'def');
+  const atks = items.filter((_, i) => r.checks[i] === 'atk');
+  const linhas = [
+    `🔧 Inspeção de veículo — ${r.placa}`,
+    `Veículo: ${r.modelo}`,
+    `Data: ${fmtDate(r.data)}`,
+  ];
+  if (r.resp) linhas.push(`Responsável: ${r.resp}`);
+  if (r.kmAtual) linhas.push(`KM atual: ${fmtKm(r.kmAtual)}`);
+  linhas.push(`Óleo: ${r.oilStatus === 'bad' ? '🔴 vencido' : r.oilStatus === 'warn' ? '🟡 trocar em breve' : r.oilStatus === 'ok' ? '🟢 OK' : 'não informado'}${r.kmProx ? ` (próxima troca em ${fmtKm(r.kmProx)})` : ''}`);
+  if (defs.length) linhas.push(`❌ Defeitos: ${defs.join('; ')}`);
+  if (atks.length) linhas.push(`⚠️ Atenção: ${atks.join('; ')}`);
+  if (!defs.length && !atks.length) linhas.push('✅ Sem defeitos registrados.');
+  if (r.obs) linhas.push(`Observações: ${r.obs}`);
+  return linhas.join('\n');
+}
+function repairText(r) {
+  const linhas = [
+    `${r.status === 'concluido' ? '✅ Reparo concluído' : '🔧 Pedido de reparo'} — ${r.placa}`,
+    `Veículo: ${r.modelo}`,
+    `Inspeção: ${fmtDate(r.dataInspecao)}`,
+  ];
+  if (r.resp) linhas.push(`Responsável: ${r.resp}`);
+  if (r.defects?.length) linhas.push(`❌ Defeitos: ${r.defects.join('; ')}`);
+  if (r.atks?.length) linhas.push(`⚠️ Atenção: ${r.atks.join('; ')}`);
+  if (r.obs) linhas.push(`Observações: ${r.obs}`);
+  if (r.status === 'concluido' && r.conclusion) {
+    linhas.push(`Concluído em: ${fmtDate(r.conclusion.dataConc)}`);
+    linhas.push(`Mecânico: ${r.conclusion.mecanico}`);
+    if (r.conclusion.pecas) linhas.push(`Serviços: ${r.conclusion.pecas}`);
+    if (r.conclusion.custo) linhas.push(`Custo: ${fmtBRL(parseFloat(r.conclusion.custo))}`);
+    if (r.conclusion.obs) linhas.push(`Obs. do reparo: ${r.conclusion.obs}`);
+  }
+  return linhas.join('\n');
+}
+function shareWhats(text) { window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank'); }
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); showToast('📋 Resumo copiado'); }
+  catch {
+    const ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast('📋 Resumo copiado'); } catch { showToast('⚠️ Não consegui copiar'); }
+    ta.remove();
+  }
+}
+function shareInspectionWhats(id) { const r = db.find(x => x.id === id); if (r) shareWhats(inspectionText(r)); }
+function copyInspectionText(id) { const r = db.find(x => x.id === id); if (r) copyText(inspectionText(r)); }
+function shareRepairWhats(id) { const r = repairDB.find(x => x.id === id); if (r) shareWhats(repairText(r)); }
+function copyRepairText(id) { const r = repairDB.find(x => x.id === id); if (r) copyText(repairText(r)); }
+
+// ═══ FOTO DO DEFEITO ═══
+function onFotoSelect(event) {
+  const file = event.target.files && event.target.files[0];
+  event.target.value = '';
+  if (!file) return;
+  const img = new Image();
+  const url = URL.createObjectURL(file);
+  img.onload = () => {
+    try {
+      const max = 1024;
+      const scale = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+      canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+      pendingFoto = canvas.toDataURL('image/jpeg', 0.7);
+      const prev = document.getElementById('fotoPreview');
+      prev.src = pendingFoto; prev.style.display = 'block';
+      document.getElementById('fotoRemoveBtn').style.display = 'inline-block';
+      showToast('📷 Foto pronta para salvar');
+    } catch { showToast('⚠️ Não consegui processar a foto'); }
+    URL.revokeObjectURL(url);
+  };
+  img.onerror = () => { URL.revokeObjectURL(url); showToast('⚠️ Não consegui abrir a foto'); };
+  img.src = url;
+}
+function clearPendingFoto() {
+  pendingFoto = null;
+  const prev = document.getElementById('fotoPreview');
+  if (prev) { prev.removeAttribute('src'); prev.style.display = 'none'; }
+  const btn = document.getElementById('fotoRemoveBtn');
+  if (btn) btn.style.display = 'none';
+}
+function removeInspectionFoto(id) {
+  const r = db.find(x => x.id === id);
+  if (!r || !r.foto) return;
+  if (!confirm('Remover a foto desta inspeção?')) return;
+  delete r.foto;
+  saveDB();
+  openDetail(id);
+  showToast('🗑️ Foto removida');
 }
 </script>
 </body>
